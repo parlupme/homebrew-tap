@@ -1,26 +1,26 @@
 class Parlup < Formula
   desc "Permanent <handle>.parlup.me addresses, shared sessions, Objects & Memory CLI"
   homepage "https://parlup.me"
-  version "0.8.1"
+  version "0.8.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/parlupme/releases/releases/download/v0.8.1/parlup-darwin-arm64"
-      sha256 "802f28f85de32da0f490a1abd05627e7bb3c7c7a4c11aadbce61888dbaca7b07"
+      url "https://github.com/parlupme/releases/releases/download/v0.8.2/parlup-darwin-arm64"
+      sha256 "977963190494c9c276e1255cfa5bf8c9b0fa100738ec86ee7c15d941cdf69c41"
     else
-      url "https://github.com/parlupme/releases/releases/download/v0.8.1/parlup-darwin-amd64"
-      sha256 "8f76392e1edacd800b86ead68444c0f936df3f50de70542e6976b4f89983222f"
+      url "https://github.com/parlupme/releases/releases/download/v0.8.2/parlup-darwin-amd64"
+      sha256 "67089afd54363b8a230fc382be956697cbc95ee440236a21d5cd0e52e5e52a58"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/parlupme/releases/releases/download/v0.8.1/parlup-linux-arm64"
-      sha256 "e6c6e5e0ffc15bbf51380384306cb72b9f57cb62f38d3bf753fcce9ffbaa45b1"
+      url "https://github.com/parlupme/releases/releases/download/v0.8.2/parlup-linux-arm64"
+      sha256 "18ac2f32d67481795e25d8c50f81cd7300c1aaa5b365d5b85c5eb5018d27fe00"
     else
-      url "https://github.com/parlupme/releases/releases/download/v0.8.1/parlup-linux-amd64"
-      sha256 "c16c2ac7a4cee565e0d62e3f4b36d9b4bc4a7519e86c55f7540f103a70a455e7"
+      url "https://github.com/parlupme/releases/releases/download/v0.8.2/parlup-linux-amd64"
+      sha256 "1e46795002c824c679edd9b9c362d21404d42bbc06c32b6cd4a05de0a8eb6035"
     end
   end
 
